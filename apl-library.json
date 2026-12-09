@@ -1,20 +1,20 @@
 {
-  "name": "typedpy",
-  "package": "typedpy",
-  "version": "1.0.0",
-  "title": "مكتبة typedpy — مكتبة typedpy للغة APL للغة APL",
-  "description": "مكتبة typedpy للغة APL. كلمات عربية للغة APL تلف حزمة typedpy.",
-  "entry": "typedpy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "typedpy"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "typedpy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-typedpy"
+ "name": "typedpy",
+ "package": "typedpy",
+ "version": "1.0.0",
+ "title": "مكتبة typedpy للغة APL",
+ "description": "مكتبة typedpy للغة APL. كلمات عربية للغة APL تلف حزمة typedpy.",
+ "entry": "typedpy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "typedpy"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "typedpy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-typedpy"
 }
